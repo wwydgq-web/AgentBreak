@@ -1,0 +1,17 @@
+/build/
+/AgentBreak.exe
+/dist/
+/promo/
+/AgentBreak-*.mp4
+/AgentBreak-*.png
+.env
+.env.*
+*.user
+*.pfx
+*.p12
+*.key
+*.log
+*.bak
+/.vs/
+Thumbs.db
+Desktop.ini
