@@ -9,11 +9,7 @@ Send a task in Codex, DeepSeek Harness (DSH), or WorkBuddy. If the agent is stil
   <img src="preview.png" height="350" alt="AgentBreak settings in Simplified Chinese">
 </p>
 
-> **AI disclosure**
->
-> I asked AI to help me figure out how to relax while I waited for it to finish working.
->
-> I came up with the idea, chose the features, tested the app myself, and made the final calls. AI helped at every stage, from refining the requirements and designing the interface to writing code, running tests, fixing bugs, documenting the app, packaging it, and publishing the release. AI also produced the promo video and its voice-over.
+> **AI contributed to every stage of AgentBreak’s development and production.**
 
 ## Get started
 
