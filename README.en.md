@@ -9,6 +9,12 @@ Send a task in Codex, DeepSeek Harness (DSH), or WorkBuddy. If the agent is stil
   <img src="preview.png" height="350" alt="AgentBreak settings in Simplified Chinese">
 </p>
 
+> **AI disclosure**
+>
+> I asked AI to help me figure out how to relax while I waited for it to finish working.
+>
+> I came up with the idea, chose the features, tested the app myself, and made the final calls. AI helped at every stage, from refining the requirements and designing the interface to writing code, running tests, fixing bugs, documenting the app, packaging it, and publishing the release. AI also produced the promo video and its voice-over.
+
 ## Get started
 
 1. Download [**AgentBreak-v1.0.0-win-x64.zip**](https://github.com/wwydgq-web/AgentBreak/releases/download/v1.0.0/AgentBreak-v1.0.0-win-x64.zip) from [**Releases**](https://github.com/wwydgq-web/AgentBreak/releases/latest), extract the archive and run `AgentBreak.exe`. The app has a Simplified Chinese interface.
